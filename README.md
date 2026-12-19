@@ -3,10 +3,12 @@
 This repository holds the OpenFlow rulesets, traffic traces and pipeline configurations that [Sable](https://github.com/Sable-Incremental-Cache-Eviction/sable) runs on. Sable includes it as a git submodule at `sable/rulesets`, and Sable's dataset generators write their output into it.
 
 ```
-configs/      one YAML configuration per pipeline
-gigaflow/     source rulesets and traffic traces (Gigaflow, ASPLOS'25)
-updates/      written by Sable: base and update rulesets per update pattern (gitignored)
-generated/    written by Sable: per-table CSVs and traffic per update pattern (gitignored)
+rulesets/
+├── configs/                        # One YAML configuration per pipeline
+├── gigaflow/                       # Source rulesets and traffic traces (Gigaflow, ASPLOS '25)
+├── updates/                        # Written by Sable: base and update rulesets per update pattern (gitignored)
+├── generated/                      # Written by Sable: per-table CSVs and traffic per update pattern (gitignored)
+└── README.md, LICENSE
 ```
 
 ## Source rulesets
