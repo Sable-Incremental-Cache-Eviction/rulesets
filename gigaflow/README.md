@@ -9,7 +9,7 @@ Instead of using the output of PipeBench, which is noisy, we install the ruleset
 | `low-locality/antrea/ovs/of2/10k/` | Antrea | `antrea-ovs` |
 | `low-locality/cord/ofdpa/of2/10k/` | CORD OF-DPA | `cord-ofdpa` |
 | `low-locality/ovn/logical-switch/of2/10k/` | OVN logical switch | `ovn-logical-switch` |
-| `low-locality/openflow-ttp/l2l3-acl/of2/10k/` | OpenFlow TTP L2/L3 + ACL | `openflow-ttp-l2l3-acl` |
+| `low-locality/openflow-ttp/l2l3-acl/of2/10k/` | Openflow TTP L2/L3 + ACL | `openflow-ttp-l2l3-acl` |
 | `low-locality/pisces/l2l3-acl/of2/10k/` | PISCES L2/L3 + ACL | `pisces-l2l3-acl` |
 
 See "Gigaflow: Pipeline-Aware Sub-Traversal Caching for Modern SmartNICs" for more details.

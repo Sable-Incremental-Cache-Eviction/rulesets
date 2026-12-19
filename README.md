@@ -1,6 +1,6 @@
 # rulesets
 
-This repository holds the OpenFlow rulesets, traffic traces and pipeline configurations that [Sable](https://github.com/Sable-Incremental-Cache-Eviction/sable) runs on. Sable includes it as a git submodule at `sable/rulesets`, and Sable's dataset generators write their output into it.
+This repository holds the Openflow rulesets, traffic traces and pipeline configurations that [Sable](https://github.com/Sable-Incremental-Cache-Eviction/sable) runs on. Sable includes it as a git submodule at `sable/rulesets`, and Sable's dataset generators write their output into it.
 
 ```
 rulesets/
@@ -19,7 +19,7 @@ rulesets/
 |---|---|
 | `gigaflow/low-locality/pisces/l2l3-acl/of2/10k/` | PISCES L2/L3 + ACL |
 | `gigaflow/low-locality/cord/ofdpa/of2/10k/` | CORD OF-DPA |
-| `gigaflow/low-locality/openflow-ttp/l2l3-acl/of2/10k/` | OpenFlow TTP L2/L3 + ACL |
+| `gigaflow/low-locality/openflow-ttp/l2l3-acl/of2/10k/` | Openflow TTP L2/L3 + ACL |
 | `gigaflow/low-locality/antrea/ovs/of2/10k/` | Antrea |
 | `gigaflow/low-locality/ovn/logical-switch/of2/10k/` | OVN logical switch |
 
