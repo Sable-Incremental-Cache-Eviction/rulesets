@@ -1,0 +1,5 @@
+# written by Sable's dataset generators
+updates/*
+!updates/.gitkeep
+generated/*
+!generated/.gitkeep
