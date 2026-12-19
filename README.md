@@ -80,6 +80,20 @@ Every random choice (which rules become updates, rule IDs, packet IDs) comes fro
 
 Then, in Sable, regenerate the datasets and the circuit code for that configuration. Sable's `*-all-configs` and `run-all-sable-experiments` targets list the pipelines and patterns explicitly in its Makefile; add the new ones there to include them.
 
+## Reference
+
+Please cite this paper when using Sable:
+
+```bibtex
+@inproceedings{zulfiqar2027sable,
+title = {{Incremental Cache Eviction for Modern vSwitches}},
+author = {Zulfiqar, Annus and Pfaff, Ben and Antichi, Gianni and Shahbaz, Muhammad},
+booktitle = {Proceedings of the 24th USENIX Symposium on Networked Systems Design and Implementation},
+year = {2027},
+publisher = {USENIX Association},
+}
+```
+
 ## License
 
 Licensed under the [Apache License, Version 2.0](LICENSE). The source rulesets in `gigaflow/` come from the Gigaflow paper's PipeBench rulesets; cite that paper when you use them.
